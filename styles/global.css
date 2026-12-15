@@ -14,10 +14,33 @@
   --text-color-primary: #F1F5F9;
   --text-color-secondary: #CBD5E1;
 
+  --text-color-tertiary: #94A3B8;
+
+  --font-famuly: 'Archivo', sans-serif;
+  --h1: 800 24px/135% var(--font-famuly);
+  --h2: 800 16px/140% var(--font-famuly);
+  --h3: 800 14px/140% var(--font-famuly);
+  --text-span: 600 14px/145% var(--font-famuly);
+  --text: 400 16px/140% var(--font-famuly);
+  --text-sm: 400 14px/160% var(--font-famuly);
+
 }
 
 body{
+  font: var(--text);
   color: var(--text-color-primary);
   background-color: var(--bg-color);
 }
 
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+a:hover { 
+  color: var(--brand-color-light);
+}
+
+h1, h2, h3 {
+  font: inherit;
+}
