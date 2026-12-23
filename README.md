@@ -92,10 +92,6 @@ Os estilos estão separados por responsabilidade:
 - Integrar uma API ou sistema de gerenciamento de conteúdo para atualizar as notícias dinamicamente.
 - Aprimorar a adaptação do layout para diferentes tamanhos de tela.
 
-## 📄 Licença
-
-Nenhuma licença específica foi identificada no projeto. Caso ele seja publicado ou reutilizado por terceiros, defina uma licença e verifique os direitos de uso das imagens e demais recursos incluídos.
-
 ---
 
 Desenvolvido como projeto de portal de notícias com HTML e CSS.
